@@ -26,6 +26,7 @@
       </material>    
     </visual>
   </link>
+  
   <link name="base_rotation_link">
     <inertial>
       <origin rpy="0 0 0" xyz="0.0 0.0 0." />
