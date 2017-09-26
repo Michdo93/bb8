@@ -2,7 +2,7 @@
 
   <arg name="x" default="0.0" />
   <arg name="y" default="0.0" />
-  <arg name="z" default="0.0" />
+  <arg name="z" default="0.5" />
 
   <!-- Setup controllers -->
   <!-- rosparam file="$(find bb_8_gazebo)/config/default_controllers.yaml" command="load" / -->
