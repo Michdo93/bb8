@@ -22,7 +22,7 @@ include_directories(
 )
 
 link_directories(
-  /opt/ros/indigo/lib
+  /opt/ros/kinetic/lib
 )
 
 catkin_package(

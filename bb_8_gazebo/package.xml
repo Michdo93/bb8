@@ -33,4 +33,7 @@
   <run_depend>robot_controllers_interface</run_depend>
   <run_depend>trajectory_msgs</run_depend>
   <run_depend>xacro</run_depend>
+  <export>
+    <gazebo_ros gazebo_model_path="${prefix}/models"/>
+  </export>
 </package>
