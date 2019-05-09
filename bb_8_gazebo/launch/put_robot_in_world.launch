@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  <include file="$(find bb_8_gazebo)/launch/include/bb_8.launch.xml" />
+</launch>
