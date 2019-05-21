@@ -16,4 +16,13 @@
     <arg name="headless" value="$(arg headless)"/>
   </include>
 
+
+    <arg name="put_robot_in_world" default="false" />
+    <arg name="put_robot_in_world_package" default="" />
+    <arg name="put_robot_in_world_launch" default="" />
+
+    <group if="$(arg put_robot_in_world)">
+        <include file="$(eval find(put_robot_in_world_package) + '/launch/' + put_robot_in_world_launch)"/>
+    </group>
+
 </launch>
