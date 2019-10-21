@@ -8,7 +8,7 @@
     <arg name="pitch" default="0.0"/>
     <arg name="yaw" default="0.0"/>
 
-    <include file="$(find bb_8_gazebo)/launch/include/bb_8.launch.xml" >
+    <include file="$(find bb_8_gazebo)/launch/spawn.launch" >
         <arg name="x" default="0.0" />
         <arg name="y" default="0.0" />
         <arg name="z" default="0.0" />

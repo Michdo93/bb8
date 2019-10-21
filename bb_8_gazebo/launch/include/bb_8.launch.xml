@@ -11,7 +11,7 @@
   <!-- rosparam file="$(find bb_8_gazebo)/config/default_controllers.yaml" command="load" / -->
 
   <!-- URDF and TF support -->
-  <param name="robot_description" command="$(find xacro)/xacro.py $(find bb_8_description)/robots/bb_8.gazebo.xacro" />
+  <param name="robot_description" command="$(find xacro)/xacro.py $(find bb_8_description)/urdf/bb_8.xacro" />
   <node name="robot_state_publisher" pkg="robot_state_publisher" type="robot_state_publisher" >
     <param name="publish_frequency" value="100.0"/>
   </node>
@@ -21,7 +21,7 @@
         args="-urdf -x $(arg x) -y $(arg y) -z $(arg z) -R $(arg roll) -P $(arg pitch) -Y $(arg yaw) -model bb_8 -param robot_description"/>
 
   <!-- Head Camera Pipeline -->
-  <include file="$(find bb_8_gazebo)/launch/include/head_camera.launch.xml" />
+  <include file="$(find bb_8_gazebo)/launch/include/head_camera.launch" />
 
   <!-- Start a mux between application and teleop -->
   <node pkg="topic_tools" type="mux" name="cmd_vel_mux" respawn="true" args="base_controller/command /cmd_vel /teleop/cmd_vel">
