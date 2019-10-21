@@ -6,6 +6,7 @@
   <xacro:include filename="$(find bb_8_description)/urdf/bb_8.gazebo" />
   <xacro:include filename="$(find bb_8_description)/urdf/macros.xacro" />
   <xacro:include filename="$(find bb_8_description)/urdf/bb_8_dummy.xacro" />
+  <xacro:include filename="$(find bb_8_description)/urdf/bb_8_head.xacro" />
 
   <link name="link_chassis">
     <!-- pose and inertial -->
@@ -31,7 +32,8 @@
   <xacro:link_wheel name="link_left_wheel" r="${sphere_radius}" l="${wheel_thickness}" incr="${wheel_increment}"/>
   <xacro:joint_wheel name="joint_left_wheel" child="link_left_wheel" origin_xyz="0 ${-1*sphere_radius/2.0} 0" />
 
-
   <xacro:bb_8_dummy  name="bb_8_dummy" parent="link_chassis" r="${sphere_radius}" l="${wheel_thickness}" incr="${wheel_increment}"/>
+
+  <xacro:bb_8_head  parent="link_chassis"/>
 
 </robot>

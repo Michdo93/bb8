@@ -25,6 +25,7 @@
         output="screen" args="--namespace=/bb_8
                               joint_state_controller
                               direction_joint_position_controller
+                              head_joint_position_controller
                               --shutdown-timeout 3">
   </node>
 
