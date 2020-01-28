@@ -41,7 +41,7 @@ catkin_package(
 
 
 add_library(gazebo_bb_8_controller src/gazebo_bb_8_controller.cpp)
-target_link_libraries(gazebo_bb_8_controller gazebo_ros_utils ${GAZEBO_LIBRARIES} ${catkin_LIBRARIES} ${Boost_LIBRARIES})
+target_link_libraries(gazebo_bb_8_controller ${GAZEBO_LIBRARIES} ${catkin_LIBRARIES} ${Boost_LIBRARIES})
 
 
 #add_library(bb_8_gazebo_plugin src/plugin.cpp)
