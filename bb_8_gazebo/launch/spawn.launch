@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <launch>
-    <param name="robot_description" command="$(find xacro)/xacro.py '$(find bb_8_description)/urdf/bb_8.xacro'"/>
+    <param name="robot_description" command="$(find xacro)/xacro '$(find bb_8_description)/urdf/bb_8.xacro'"/>
     <rosparam file="$(find bb_8_gazebo)/config/bb_8_description_control.yaml"
             command="load"/>
 
