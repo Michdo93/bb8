@@ -7,7 +7,14 @@
             <inertial>
               <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
               <mass value="${head_mass}" />
-              <sphere_inertia mass="${head_mass}" r="${head_radius}" />
+              <inertia
+                    ixx="${2*head_mass*head_radius*head_radius/5}"
+                    ixy = "0"
+                    ixz = "0"
+                    iyy="${2*head_mass*head_radius*head_radius/5}"
+                    iyz = "0"
+                    izz="${2*head_mass*head_radius*head_radius/5}"
+              />
             </inertial>
             <collision>
               <origin rpy="0 0 0" xyz="0 0 ${sphere_radius}" />

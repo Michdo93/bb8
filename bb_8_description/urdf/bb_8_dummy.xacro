@@ -19,7 +19,9 @@
             <inertial>
               <mass value="0.2"/>
               <origin rpy="0 1.5707 1.5707" xyz="0 0 0"/>
-               <cylinder_inertia mass="0.2" r="${r}" l="${l}" />
+               <inertia  ixx="${0.2*(3*r*r+l*l)/12}" ixy = "0" ixz = "0"
+                iyy="${0.2*(3*r*r+l*l)/12}" iyz = "0"
+                izz="${0.2*(r*r)/2}" />
             </inertial>
             <collision name="link_right_wheel_collision">
               <origin rpy="0 1.5707 1.5707" xyz="0 0 0"/>
@@ -46,10 +48,10 @@
         <transmission name="direction_joint_trans">
           <type>transmission_interface/SimpleTransmission</type>
           <joint name="direction_joint">
-            <hardwareInterface>EffortJointInterface</hardwareInterface>
+            <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
           </joint>
           <actuator name="direction_jointMotor">
-            <hardwareInterface>EffortJointInterface</hardwareInterface>
+            <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
             <mechanicalReduction>1</mechanicalReduction>
           </actuator>
         </transmission>
