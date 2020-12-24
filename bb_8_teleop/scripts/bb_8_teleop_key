@@ -161,7 +161,7 @@ if __name__=="__main__":
             target_speed = speed * x
             target_turn = turn * th
 
-	    h_target_speed = speed * h_x
+            h_target_speed = speed * h_x
             h_target_turn = turn * h_th
 
             if target_speed > control_speed:
@@ -204,8 +204,8 @@ if __name__=="__main__":
             #print("target: vx: {0}, wz: {1}".format(target_speed, target_turn))
             #print("publihsed: vx: {0}, wz: {1}".format(twist.linear.x, twist.angular.z))
 
-    except:
-        print(e)
+    except Exception as ex:
+        print(ex)
 
     finally:
         twist = Twist()
