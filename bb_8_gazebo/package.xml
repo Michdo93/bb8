@@ -8,12 +8,13 @@
   <maintainer email="jcapriles@theconstructsim.com">Jose Capriles</maintainer>
   <license>BSD</license>
   <url>http://ros.org/wiki/bb_8_gazebo</url>
-  
+
   <buildtool_depend>catkin</buildtool_depend>
 
   <build_depend>angles</build_depend>
   <build_depend>control_toolbox</build_depend>
   <build_depend>gazebo_ros</build_depend>
+  <build_depend>gazebo_plugins</build_depend>
   <build_depend>robot_controllers</build_depend>
   <build_depend>robot_controllers_interface</build_depend>
   <build_depend>gazebo_msgs</build_depend>
