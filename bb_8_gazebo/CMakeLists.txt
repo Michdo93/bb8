@@ -33,8 +33,7 @@ catkin_package(
     robot_controllers
     robot_controllers_interface
   DEPENDS
-    gazebo
-    SDF
+    gazebo_ros
   LIBRARIES
 	#gazebo_bb_8_controller
 )
@@ -56,7 +55,7 @@ set(CMAKE_CXX_FLAGS "-std=c++11 ${CMAKE_CXX_FLAGS}")
 
 #install(
 #  TARGETS fetch_gazebo_plugin
-#  LIBRARY DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION}  
+#  LIBRARY DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION}
 #)
 
 # Mark other files for installation (e.g. launch and bag files, etc.)
