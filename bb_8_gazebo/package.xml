@@ -22,6 +22,7 @@
   <build_depend>sdformat</build_depend>
 
   <run_depend>actionlib</run_depend>
+  <run_depend>effort_controllers</run_depend>
   <run_depend>control_toolbox</run_depend>
   <run_depend>depth_image_proc</run_depend>
   <run_depend>bb_8_description</run_depend>
